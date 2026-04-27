@@ -37,5 +37,10 @@
         app:layout_constraintTop_toTopOf="@+id/discover"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
+    <ImageButton
+        android:id="@+id/heartButton"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@android:drawable/btn_star_big_off"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
