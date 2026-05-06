@@ -6,7 +6,7 @@ import com.example.week02mission.databinding.ItemHomeBinding
 
 
 class ItemHomeAdapter(private val itemList: List<Item>) :
-    RecyclerView.Adapter<ItemHomeAdapter.ViewHolder>() {
+    RecyclerView.Adapter<ItemHomeAdapter.ViewHolder>()//test {
 
     inner class ViewHolder(val binding: ItemHomeBinding) :
         RecyclerView.ViewHolder(binding.root)
@@ -19,6 +19,7 @@ class ItemHomeAdapter(private val itemList: List<Item>) :
         )
         return ViewHolder(binding)
     }
+
 
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
         val item = itemList[position]
